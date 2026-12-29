@@ -1,0 +1,6 @@
+1. Create free Resend account at resend.com, create API key.
+2. Cloudflare Workers & Pages -> Create application -> Pages -> Connect to Git -> select repo.
+3. Build command: leave empty. Build output directory: / or public if index.html is there.
+4. Pages project Settings -> Environment variables -> add RESEND_API_KEY, encrypt, Production.
+5. Put functions/api/contact.js in repo root, index.html in root or output folder.
+6. Redeploy, test chat form.
